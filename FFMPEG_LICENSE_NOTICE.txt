@@ -1,0 +1,14 @@
+FFmpeg 실행 파일은 EnjoySoundValueLocal.exe에 링크하지 않습니다.
+로컬 서버가 ffmpeg.exe와 ffprobe.exe를 별도 프로세스로 실행합니다.
+
+이 바이너리는 BtbN FFmpeg-Builds의 Windows LGPL 빌드입니다.
+https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-lgpl.zip
+
+라이선스는 GNU LGPLv2.1입니다.
+https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+원본 소스와 빌드 스크립트:
+https://github.com/FFmpeg/FFmpeg
+https://github.com/BtbN/FFmpeg-Builds
+
+받은 빌드 이름과 라이선스 원문은 ffmpeg-license 폴더에 있습니다.

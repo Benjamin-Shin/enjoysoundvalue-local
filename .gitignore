@@ -1,0 +1,11 @@
+.venv/
+.tools/
+dist/
+build/
+ffmpeg.exe
+ffprobe.exe
+ffmpeg-license/
+fonts/*.ttf
+fonts/*.otf
+**/__pycache__/
+*.pyc

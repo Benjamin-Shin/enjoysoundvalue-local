@@ -1,0 +1,11 @@
+자막 글꼴은 Google Fonts에서 받습니다. 라이선스는 SIL Open Font License 1.1입니다.
+https://scripts.sil.org/OFL
+
+- Noto Sans KR
+- IBM Plex Sans KR
+- NanumGothic
+- Noto Serif KR
+- NanumMyeongjo
+- Gowun Batang
+
+원본: https://github.com/google/fonts

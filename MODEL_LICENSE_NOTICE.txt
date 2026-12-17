@@ -1,0 +1,9 @@
+Supertonic 3 코드는 MIT 라이선스입니다.
+모델 가중치는 OpenRAIL-M 라이선스이며, 이용 제한(라이선스 5항과 Attachment A)이 적용됩니다.
+가중치는 수정하지 않습니다. 모델을 받는 사용자에게 이 고지와 원문 라이선스를 함께 제공해야 합니다.
+
+모델 라이선스:
+https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE
+
+코드:
+https://github.com/supertone-inc/supertonic-py

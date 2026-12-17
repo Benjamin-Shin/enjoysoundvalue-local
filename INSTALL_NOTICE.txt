@@ -1,0 +1,15 @@
+﻿EnjoySoundValue Local을 이 Windows 사용자 폴더에 설치합니다. 관리자 권한은 쓰지 않습니다.
+서버는 이 PC의 127.0.0.1:8790에서만 열리고, 방화벽 예외나 Windows 서비스로 등록하지 않습니다.
+
+음성 모델(Supertonic 3, 약 400MB)은 설치 파일에 들어 있지 않습니다.
+처음 음성을 만들 때 %LOCALAPPDATA%\EnjoySoundValue\supertonic-3 로 받습니다.
+Supertonic 코드는 MIT이고, 모델 가중치는 OpenRAIL-M입니다.
+이용 제한(라이선스 5항과 Attachment A)이 적용됩니다. 가중치는 수정하지 않습니다.
+https://huggingface.co/Supertone/supertonic-3/blob/main/LICENSE
+
+FFmpeg는 이 프로그램에 링크하지 않은 별도 LGPL 실행 파일입니다.
+원문과 소스 안내는 설치 폴더의 FFMPEG_LICENSE_NOTICE.txt와 ffmpeg-license에 있습니다.
+
+자막 글꼴은 SIL Open Font License 1.1입니다. 안내는 FONTS_LICENSE_NOTICE.txt에 있습니다.
+
+이 설치 프로그램의 서버 코드는 MIT입니다.
