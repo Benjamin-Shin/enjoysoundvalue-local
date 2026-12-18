@@ -8,10 +8,10 @@ function Test-PythonAtLeast39([string]$command, [string[]]$prefix) {
 
 $venvPython = Join-Path $PSScriptRoot ".venv\Scripts\python.exe"
 if (-not (Test-Path $venvPython)) {
-  if ((Get-Command py -ErrorAction SilentlyContinue) -and (Test-PythonAtLeast39 "py" @("-3"))) {
-    py -3 -m venv (Join-Path $PSScriptRoot ".venv")
-  } elseif ((Get-Command python -ErrorAction SilentlyContinue) -and (Test-PythonAtLeast39 "python" @())) {
+  if ((Get-Command python -ErrorAction SilentlyContinue) -and (Test-PythonAtLeast39 "python" @())) {
     python -m venv (Join-Path $PSScriptRoot ".venv")
+  } elseif ((Get-Command py -ErrorAction SilentlyContinue) -and (Test-PythonAtLeast39 "py" @("-3"))) {
+    py -3 -m venv (Join-Path $PSScriptRoot ".venv")
   } else {
     throw "Python 3.9 이상이 필요합니다. https://www.python.org/downloads/ 에서 설치한 뒤 PATH에 넣으세요."
   }
